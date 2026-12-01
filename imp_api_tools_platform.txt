@@ -1,0 +1,25 @@
+Ab tak jitne platforms mention kiye hain, unmein **total 16 unique practice options** hain. Duplicate names hata kar:
+
+1. Staffcoder
+2. BuBird Challenges
+3. 10xDebuggable
+4. APIRun
+5. BenchWork
+6. Backend Challenges (GitHub)
+7. HackerRank
+8. Codewars
+9. Exercism
+10. ByteCamel
+11. API Challenges
+12. Real Python
+13. Postman
+14. Django REST Framework Tutorial
+15. DummyJSON
+16. JSONPlaceholder
+
+**Additional API testing tools/playgrounds:**
+
+- HTTPBin
+- Restful Booker
+
+Yaani **18 unique resources/options** ab tak discuss hue hain.
