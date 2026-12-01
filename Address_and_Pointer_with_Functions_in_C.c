@@ -11,7 +11,7 @@ printf("%d",*p);
 int main()
 {
 int a = 99;
-printf("Value of a Initially yaani shuruat m = %d",a);
+printf("\nValue of a Initially yaani shuruat m = %d  ",a);
 change(&a);
 return 0;
 }
