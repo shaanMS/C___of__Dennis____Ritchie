@@ -1,4 +1,4 @@
-#inlcude<stdio.h>
+#include<stdio.h>
 
 void* i_return_pointer()
  {
