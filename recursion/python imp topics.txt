@@ -1,0 +1,17 @@
+- **Function counter:** `count` ko function ke bahar/global ya class-level rakho.
+- **Local variable:** function ke andar; har call par reset.
+- **Global variable:** `global count` se function ke andar modify.
+- **Class/object:** `self` = current object; `ob.utility()` mein `self` automatically pass hota hai.
+- **`self.count`:** same object ke calls mein persist; naye object par reset.
+- **Class attribute:** `Solution.count`; sab objects share karte hain.
+- **Constructor `__init__`:** object banate waqt initial values set karta hai.
+- **`range(n)`:** `0` se `n-1`; loop `n` baar.
+- **`for _ in range(n)`:** code `n` baar repeat; `_` unused variable.
+- **`if / elif / else`:** condition true ho to block chalta hai; indentation zaroori.
+- **`==` compare, `=` assign.**
+- **`and / or / not`:** logical operators.
+- **Default argument:** `def f(x=0)`; argument na do to default use hota hai.
+- **Mutable default (`[]`, `{}`):** avoid karo; `None` use karo.
+- **Operator precedence:** `()` > `**` > `* / // %` > `+ -` > comparisons > `not` > `and` > `or`.
+- **`print(x, end=" ")`:** same line par space ke saath print.
+- **GfG Kth call solution:** `count = 0` class-level + `def utility(self)` + `Solution.count += 1`.
