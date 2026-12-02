@@ -1,0 +1,86 @@
+Yeh question ka matlab hai: ek function `utility()` hai jo **har call par apni call ka number print** karega.
+
+- Driver code `n` baar `utility()` call karega.
+- Pehli call par `1`, doosri par `2`, teesri par `3` … aise print hona chahiye.
+- Aapko sirf `count` variable ko **sahi jagah declare** karna hai.
+
+## Kyun `count` global hona chahiye?
+
+Agar aap `count` ko function ke andar declare karte:
+
+```python
+def utility():
+    count = 0
+    count += 1
+    print(count)
+```
+
+To **har call par `count` dobara 0 ho jayega**, kyunki function ke andar ka variable function khatam hone par reset ho jata hai. Isliye output hamesha `1 1 1 1` aayega.
+
+Lekin `count` ko **global / class-level / static** jagah par rakhne se uski value calls ke beech preserve rehti hai.
+
+## Correct idea
+
+```python
+count = 0   # global variable: function calls ke beech value retain hoti hai
+
+def utility():
+    global count
+    count += 1
+    print(count, end=" ")
+```
+
+Agar driver code `utility()` ko 4 baar call kare:
+
+```python
+utility()
+utility()
+utility()
+utility()
+```
+
+Output:
+
+```text
+1 2 3 4
+```
+
+## Step-by-step
+
+| Call | `count` before | `count += 1` | Print |
+|---|---:|---:|---:|
+| 1st | 0 | 1 | 1 |
+| 2nd | 1 | 2 | 2 |
+| 3rd | 2 | 3 | 3 |
+| 4th | 3 | 4 | 4 |
+
+## Important point
+
+Question mein “just declare count in its right place” ka matlab hai:
+
+- `count` ko **function ke bahar/global scope** mein declare karo.
+- Function ke andar usay increment karo.
+- Phir print karo.
+
+Agar language C++ ho, to usually aisa hota hai:
+
+```cpp
+int count = 0;   // global
+
+void utility() {
+    count++;
+    cout << count << " ";
+}
+```
+
+Ya function-static variable:
+
+```cpp
+void utility() {
+    static int count = 0;  // sirf pehli baar initialize hota hai
+    count++;
+    cout << count << " ";
+}
+```
+
+`static` variable function ke andar hone par bhi apni value **next call tak yaad rakhta hai**, isliye output `1 2 3 4` aata hai.
