@@ -1,17 +1,252 @@
-- **Function counter:** `count` ko function ke bahar/global ya class-level rakho.
-- **Local variable:** function ke andar; har call par reset.
-- **Global variable:** `global count` se function ke andar modify.
-- **Class/object:** `self` = current object; `ob.utility()` mein `self` automatically pass hota hai.
-- **`self.count`:** same object ke calls mein persist; naye object par reset.
-- **Class attribute:** `Solution.count`; sab objects share karte hain.
-- **Constructor `__init__`:** object banate waqt initial values set karta hai.
-- **`range(n)`:** `0` se `n-1`; loop `n` baar.
-- **`for _ in range(n)`:** code `n` baar repeat; `_` unused variable.
-- **`if / elif / else`:** condition true ho to block chalta hai; indentation zaroori.
-- **`==` compare, `=` assign.**
-- **`and / or / not`:** logical operators.
-- **Default argument:** `def f(x=0)`; argument na do to default use hota hai.
-- **Mutable default (`[]`, `{}`):** avoid karo; `None` use karo.
-- **Operator precedence:** `()` > `**` > `* / // %` > `+ -` > comparisons > `not` > `and` > `or`.
-- **`print(x, end=" ")`:** same line par space ke saath print.
-- **GfG Kth call solution:** `count = 0` class-level + `def utility(self)` + `Solution.count += 1`.
+# Python Quick Revision
+
+## Variables
+
+- **Local variable:** function ke andar banta hai; har call par reset hota hai.
+- **Global variable:** function ke bahar banta hai; value calls ke beech retain hoti hai.
+- Function ke andar global variable change karne ke liye `global` likhna hota hai.
+
+```python
+count = 0
+
+def utility():
+    global count
+    count += 1
+```
+
+## Function aur self
+
+- `self` current object ka reference hota hai.
+- `ob.utility()` call karte waqt Python automatically `ob` ko `self` bana deta hai.
+- Isliye class method mein `self` likhna zaroori hai.
+
+```python
+class Solution:
+    def utility(self):
+        ...
+```
+
+Galat:
+
+```python
+def utility():
+    ...
+```
+
+## Counter banane ke tarike
+
+### Global counter
+
+```python
+count = 0
+
+def utility():
+    global count
+    count += 1
+    print(count, end=" ")
+```
+
+### Instance counter
+
+```python
+class Solution:
+    def __init__(self):
+        self.count = 0
+
+    def utility(self):
+        self.count += 1
+        print(self.count, end=" ")
+```
+
+Same object se calls karo:
+
+```python
+ob = Solution()
+ob.utility()
+ob.utility()
+```
+
+### Class counter
+
+```python
+class Solution:
+    count = 0
+
+    def utility(self):
+        Solution.count += 1
+        print(Solution.count, end=" ")
+```
+
+Har naye object se bhi counting continue rahegi.
+
+## Constructor
+
+- `__init__` object banate waqt automatically call hota hai.
+- Initial values set karne ke liye use hota hai.
+
+```python
+class Solution:
+    def __init__(self):
+        self.count = 0
+```
+
+## range() aur for loop
+
+```python
+range(n)
+```
+
+- `0` se `n - 1` tak.
+- Total `n` baar loop chalta hai.
+- `n` included nahi hota.
+
+```python
+for _ in range(n):
+    ob.utility()
+```
+
+- `_` ka matlab: loop variable ki value use nahi karni.
+- Sirf `n` baar repeat karna hai.
+
+```python
+for i in range(1, n + 1):
+    print(i, end=" ")
+```
+
+- `1` se `n` tak print karta hai.
+- `n + 1` isliye kyunki end value exclude hoti hai.
+
+## if-elif-else
+
+```python
+if marks >= 90:
+    print("A")
+elif marks >= 75:
+    print("B")
+else:
+    print("Fail")
+```
+
+- Pehli `True` condition wala block chalta hai.
+- `elif` multiple ho sakte hain.
+- `else` optional hai.
+- Colon `:` aur indentation zaroori hai.
+
+## Comparison operators
+
+```text
+==   equal
+!=   not equal
+>    greater than
+<    less than
+>=   greater or equal
+<=   less or equal
+```
+
+- `=` value assign karta hai.
+- `==` values compare karta hai.
+
+## Logical operators
+
+```text
+and   dono conditions true
+or    koi ek condition true
+not   condition ulta
+```
+
+```python
+if age >= 18 and has_id:
+    print("Allowed")
+```
+
+## Default arguments
+
+```python
+def greet(name="Guest"):
+    print("Hello", name)
+```
+
+- Argument na do to default value use hoti hai.
+- Default value counter persistence ke liye use nahi hoti.
+
+```python
+def utility(count=0):
+    count += 1
+```
+
+Har call par `count` dobara `0` hoga.
+
+## Mutable default trap
+
+```python
+def add(item, items=[]):   # avoid
+    items.append(item)
+```
+
+Safe version:
+
+```python
+def add(item, items=None):
+    if items is None:
+        items = []
+    items.append(item)
+```
+
+## Operator precedence
+
+```text
+()  >  **  >  * / // %  >  + -  >  comparisons  >  not  >  and  >  or
+```
+
+```python
+2 + 3 * 4      # 14
+(2 + 3) * 4    # 20
+```
+
+## print() tips
+
+```python
+print(count, end=" ")
+```
+
+- Default `end="\n"` hota hai.
+- `end=" "` se same line par space ke saath print hota hai.
+
+## GfG Kth Call final code
+
+```python
+class Solution:
+    count = 0
+
+    def utility(self):
+        Solution.count += 1
+        print(Solution.count, end=" ")
+```
+
+Driver:
+
+```python
+ob = Solution()
+
+for _ in range(n):
+    ob.utility()
+```
+
+Output for `n = 4`:
+
+```text
+1 2 3 4
+```
+
+## One-line rules
+
+- Function ke andar variable = local.
+- Function ke bahar variable = global.
+- `self` = current object.
+- `self.count` = per-object counter.
+- `Solution.count` = shared counter.
+- `range(n)` = `0` to `n-1`.
+- `for _ in range(n)` = repeat `n` times.
+- `==` compare, `=` assign.
+- `print(x, end=" ")` = same line output.
+- Complex expression mein parentheses lagao.
