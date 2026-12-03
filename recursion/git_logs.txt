@@ -1,0 +1,399 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\username>cd C:\Users\username\Desktop\C\C___of__Dennis____Ritchie
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>dir recursion
+ Volume in drive C has no label.
+ Volume Serial Number is 122D-7E2B
+
+ Directory of C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion
+
+02-12-2026  16:52    <DIR>          .
+02-12-2026  16:52    <DIR>          ..
+01-12-2026  15:57            93,223 a.exe
+01-12-2026  12:53               203 adressOFfunction.c
+01-12-2026  14:33               246 function_as_pointer.c
+28-11-2026  14:11               242 function_pointer1.c
+28-11-2026  16:05             3,944 function_pointerSpecificNotes.txt
+01-12-2026  14:49               198 function_return_pointer.c
+01-12-2026  15:57               148 function_to_store_address.c
+02-12-2026  16:53             4,305 python imp topics.txt
+02-12-2026  16:17             2,000 python_imp_global_var_oop_counter_topic.txt
+28-11-2026  16:42                81 recursion2.c
+              10 File(s)        104,590 bytes
+               2 Dir(s)  52,251,054,080 bytes free
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>mkdir Basics Pointers Memory_DMA Data_Structures Networking Graphics Web Notes _binaries & move Notes.txt Notes\comma_operator_notes.txt & move questions.txt Basics\preprocessor_questions.txt & move Pointer1.c Pointers\pointer_basics.c & move Address_and_Pointer_with_Functions_in_C.c Pointers\call_by_reference.c & move recursion1.c recursion\recursion_stack_address.c & move call_stack.c recursion\call_stack_overflow.c & move dma.c Memory_DMA\malloc_dynamic_array.c & move LinkedList.c Data_Structures\linked_list_struct.c & move server.c Networking\tcp_server_winsock.c & move Client.java Networking\Client.java & move c_practice.c Graphics\raylib_window.c & move array.html Web\array.html & move a.exe _binaries\ & move server.exe _binaries\ & move Client.class _binaries\ & echo _binaries/> .gitignore & echo *.exe>> .gitignore & echo *.class>> .gitignore & dir /s /b
+A subdirectory or file Basics already exists.
+Error occurred while processing: Basics.
+A subdirectory or file Pointers already exists.
+Error occurred while processing: Pointers.
+A subdirectory or file Memory_DMA already exists.
+Error occurred while processing: Memory_DMA.
+A subdirectory or file Data_Structures already exists.
+Error occurred while processing: Data_Structures.
+A subdirectory or file Networking already exists.
+Error occurred while processing: Networking.
+A subdirectory or file Graphics already exists.
+Error occurred while processing: Graphics.
+A subdirectory or file Web already exists.
+Error occurred while processing: Web.
+A subdirectory or file Notes already exists.
+Error occurred while processing: Notes.
+A subdirectory or file _binaries already exists.
+Error occurred while processing: _binaries.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.gitignore
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Basics
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\compiler
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Data_Structures
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Graphics
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Memory_DMA
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Networking
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Notes
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Pointers
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\README.md
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Web
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\_binaries
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\COMMIT_EDITMSG
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\config
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\description
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\FETCH_HEAD
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\HEAD
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\index
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\info
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\ORIG_HEAD
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\packed-refs
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\applypatch-msg.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\commit-msg.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\fsmonitor-watchman.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\post-update.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\pre-applypatch.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\pre-commit.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\pre-merge-commit.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\pre-push.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\pre-rebase.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\pre-receive.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\prepare-commit-msg.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\push-to-checkout.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\sendemail-validate.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\hooks\update.sample
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\info\exclude
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\HEAD
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\heads
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\remotes
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\stash
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\heads\main
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\remotes\origin
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\remotes\origin\HEAD
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\logs\refs\remotes\origin\main
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\00
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\03
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\08
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\0c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\0e
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\10
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\12
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\16
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\1e
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\20
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\21
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\24
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\26
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\27
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\2d
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\2f
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\32
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\38
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\39
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\3d
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\43
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\4b
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\4e
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\53
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\55
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\58
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\5a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\5c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\64
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\65
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\6a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\74
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\77
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\7a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\7b
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\7c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\81
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\82
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\84
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\86
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\8c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\8e
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\98
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\99
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\9a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\a0
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\a5
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ac
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ae
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\af
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b4
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b5
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b6
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b8
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\be
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c1
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c2
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c8
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c9
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\d4
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\d8
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\d9
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\dd
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\df
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\e2
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\e3
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ea
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\f0
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\f8
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\fd
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\fe
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ff
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\info
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\pack
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\00\8e56019f1a8505efe05edf6262365d6a5599ef
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\03\1d66b888ecd5dca92fb570153c10f3329af1f5
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\08\e89f67b83979dac95b3d54ff0105a2a1e4c23d
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\0c\8877300884c3d0b412057ff2b4f35b84fc458e
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\0c\b624b1b4d8af19fc3a9991dee5abb4ba36767b
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\0e\f99c5bd599dcc237a75f8435d715a2623edaa0
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\10\03e496021ca16d233ad85612ccbf71f4836ee8
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\12\a96244f97331e9fcd9d4c6e1a920324f37b3f7
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\16\2ff5b17f291fcbc1d24385aa84ac802f01442f
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\16\acd4900beafe272e2b94db7af21d4cddc09c20
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\1e\349c7c1004313db30d844b181d88c4aac53758
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\20\baefecc7b4f0e0c357efca771aa9b2ee2d1c6c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\21\eba4041166ad7ac18b9666a2c797d7d756d946
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\24\27805fa4e6cabcc8a06b326d65f38f01b021c9
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\24\2862f56ad540df9469946b4d8d142e37c765cb
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\24\3dd7e875630a5dbcf18037cea493916c8bc14c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\26\d99a057c1db0d635341e810dc51c129c8440b4
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\27\d67fba5f7480a21d664b14b347ba4abaf7e9e4
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\2d\db1ca053de72e7f61ff62c1cad39bc10bb624f
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\2f\c5d5ed6583c5b2a2a81106e0aea45200fbbc2f
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\32\3506146c312576056b9b9a2ed815d434ca94dd
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\38\0b21438921f5b385834705db192b4ccffe938b
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\39\4265d01f9a9c4864141505c2780661261ee617
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\3d\f611fa1a94585c6d4c4387662a6f52e0f71fd7
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\43\5e92086df5900f6043e619a8eb0ffb973d0ff6
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\4b\bce1ab55f8fdef07a2e9e22cbf856115f51c70
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\4e\8236e78e773bb7770ad1594780dcdc74ff16cd
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\4e\db3813dd09c21fe0be405fc288b94719038829
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\53\5cbdc321d712e49b5ec1f338826d799ef63b83
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\55\006cce303ce3e5834875f007bdf6f2814d12b6
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\55\2fb0f3cc7e0c1786a16a05ab8d174a6926cc13
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\58\c22d9d0e5f545fc866d46134d58bf6fa0fc58f
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\5a\d8458a232a3d245953c3bc0532acebbd1876c0
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\5c\280bfcbdd7b20a25d18af6e6781737464f5607
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\64\2eae9740835ef41467414a2e711e7c9ae8f710
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\65\174e16e266dcbecf5fc6df1e5855651a40424c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\65\d4276e884d38bf31a4b0c42ee664c659d72129
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\6a\f94cdff1fe28de8029e171ce4e052bb04a7d17
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\74\698b030c7f0a6e3bedcda661c7e7a28525fcac
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\77\10fda309883973634705773600cb7a6e174763
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\7a\adac5d70b8e1a188bc53480c484d544082de85
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\7b\ce36ecd20725b3003a573388f54fed8ed12eaa
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\7c\91e3b58d73a4f9bb473d2ae0199afc3334d062
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\81\1dfd3cfb671c8621e19221a56d60f6eabfd525
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\82\73b5da5760034aed6e16841cc27a98465a0e96
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\84\29b0ea778ff37b1fd167a6783b82cf806219ca
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\86\9dada01c0046899d8478f5a094c6b2d0de712b
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\8c\067ca9065a9c6f70e30b4a14e036a668ac9f39
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\8e\d563ce80e4e8445a6c97e27be711678983c09a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\98\c3ca6722437d33d660a0ab3bde201deef00b20
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\99\b7852d4464143307e37c99f1a719a7988b66ef
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\9a\c7798a2692c13de5a1e8c00ea66a884cd72169
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\a0\a128e8d1ea9e7a3a976155210caec8d6d89731
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\a0\d6b6fcbf7c6684f57ae5d9a30aa05a78470ab4
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\a5\91c0e00f83dc0b4e13ffb7bbdc855b416cf25c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ac\011ea77c18460f9bbd4a1d320df89ce2e4dc2a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ae\2bcd094557e5dae569ef3e0ab39839c4bc1359
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\af\2b741f7640fe6b0db40e8e0958c2cbce9c2804
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\af\a4db0eb7b548759a2a3e15be330553dac3a14c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b4\1425a1f6b68b21ac60c3dd159b4675d1828817
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b5\3843ad4b1376cc2d9d521f3cfd4f85979e3b13
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b6\67cbba266eed087ebbba2f58e2f36fe5c0be89
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\b8\06f659562882ed123159dfb46d1cb97057ef24
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\be\129d081e16b3a92cfae85d6a16190d52ea0582
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c1\5316a6ba934041f9fb2b3a18e7b2c64ffd8d7a
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c2\bd6c917de656d34e0dcc4a2cb825a4f4fa2dac
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c8\16ea56dba32acb35be172147cdf0c31dea3c09
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\c9\ecdbd21fb9839f19e753249d259f3bd3ef8009
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\d4\a2b7a22befe40a1c36fbe7e3bfd1bc5771af19
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\d8\ec47ed2644c8b325f7e24f471cddb334f9b2d6
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\d9\ef11899169a4f3c36111fcee9f18159042138e
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\dd\027337ed4a7ee2307940c0b45c9aabfc850892
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\df\572e8848fcc553ff2270a286c298652541b287
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\e2\5d26ac1293eeaa7d7dfd20b382ea07736f2046
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\e2\9a2839ee535ff85a5310fd579b4436f4a9efe5
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\e3\d35a06727c82723c8f14a9c8195308382ba7b9
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ea\3c2ed62155c0af3759fa2d3d3b2878069220dc
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\f0\51206391091614686c645c7f894e2638cb1321
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\f8\7c500422535ca430fe9d0f97896d7c1a2baef3
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\fd\4b39033178ef856e43b43e85ef62701b10b2f0
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\fd\daaa14ad19b46c10661d736961beb5d03ccecb
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\fe\278c2bc13b2890bb5bea3a10753458a2a1c78c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\ff\6407a310c05109c1b2fce226673343d200f6a3
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\pack\pack-9ef5ff6d0725350fde4d60183eceef5350d928c6.idx
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\pack\pack-9ef5ff6d0725350fde4d60183eceef5350d928c6.pack
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\objects\pack\pack-9ef5ff6d0725350fde4d60183eceef5350d928c6.rev
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\heads
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\remotes
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\stash
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\tags
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\heads\main
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\remotes\origin
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\remotes\origin\HEAD
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\.git\refs\remotes\origin\main
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Basics\preprocessor_questions.txt
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Data_Structures\linked_list_struct.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Graphics\raylib_window.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Memory_DMA\malloc_dynamic_array.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Networking\Client.java
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Networking\tcp_server_winsock.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Notes\comma_operator_notes.txt
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Pointers\call_by_reference.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Pointers\pointer_basics.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\a.exe
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\adressOFfunction.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\call_stack_overflow.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\function_as_pointer.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\function_pointer1.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\function_pointerSpecificNotes.txt
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\function_return_pointer.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\function_to_store_address.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\python imp topics.txt
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\python_imp_global_var_oop_counter_topic.txt
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\recursion2.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\recursion\recursion_stack_address.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Web\array.html
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\_binaries\a.exe
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\_binaries\Client.class
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\_binaries\server.exe
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>mkdir Function_Pointers Python_Notes & move recursion\adressOFfunction.c Function_Pointers\address_of_function.c & move recursion\function_as_pointer.c Function_Pointers\function_as_pointer.c & move recursion\function_pointer1.c Function_Pointers\function_pointer_basics.c & move recursion\function_return_pointer.c Function_Pointers\function_return_pointer.c & move recursion\function_to_store_address.c Function_Pointers\function_store_address.c & move recursion\function_pointerSpecificNotes.txt Function_Pointers\function_pointer_notes.txt & move "recursion\python imp topics.txt" Python_Notes\python_important_topics.txt & move recursion\python_imp_global_var_oop_counter_topic.txt Python_Notes\global_var_oop_counter_topic.txt & move recursion\a.exe _binaries\a_recursion.exe & ren recursion Recursion_tmp & ren Recursion_tmp Recursion & dir /b /s Recursion
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Recursion\call_stack_overflow.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Recursion\recursion2.c
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie\Recursion\recursion_stack_address.c
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>git add .
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   .gitignore
+        renamed:    questions.txt -> Basics/preprocessor_questions.txt
+        deleted:    Client.class
+        renamed:    LinkedList.c -> Data_Structures/linked_list_struct.c
+        renamed:    recursion/adressOFfunction.c -> Function_Pointers/address_of_function.c
+        renamed:    recursion/function_as_pointer.c -> Function_Pointers/function_as_pointer.c
+        renamed:    recursion/function_pointer1.c -> Function_Pointers/function_pointer_basics.c
+        renamed:    recursion/function_pointerSpecificNotes.txt -> Function_Pointers/function_pointer_notes.txt
+        renamed:    recursion/function_return_pointer.c -> Function_Pointers/function_return_pointer.c
+        renamed:    recursion/function_to_store_address.c -> Function_Pointers/function_store_address.c
+        renamed:    c_practice.c -> Graphics/raylib_window.c
+        renamed:    dma.c -> Memory_DMA/malloc_dynamic_array.c
+        renamed:    Client.java -> Networking/Client.java
+        renamed:    server.c -> Networking/tcp_server_winsock.c
+        renamed:    Notes.txt -> Notes/comma_operator_notes.txt
+        renamed:    Address_and_Pointer_with_Functions_in_C.c -> Pointers/call_by_reference.c
+        renamed:    Pointer1.c -> Pointers/pointer_basics.c
+        renamed:    recursion/python_imp_global_var_oop_counter_topic.txt -> Python_Notes/global_var_oop_counter_topic.txt
+        renamed:    recursion/python imp topics.txt -> Python_Notes/python_important_topics.txt
+        renamed:    array.html -> Web/array.html
+        deleted:    a.exe
+        deleted:    recursion/a.exe
+        renamed:    call_stack.c -> recursion/call_stack_overflow.c
+        renamed:    recursion1.c -> recursion/recursion_stack_address.c
+        deleted:    server.exe
+
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>git commit -m "Well Organized folders and files"
+[main b9f0951] Well Organized folders and files
+ 25 files changed, 3 insertions(+)
+ create mode 100644 .gitignore
+ rename questions.txt => Basics/preprocessor_questions.txt (100%)
+ delete mode 100644 Client.class
+ rename LinkedList.c => Data_Structures/linked_list_struct.c (100%)
+ rename recursion/adressOFfunction.c => Function_Pointers/address_of_function.c (100%)
+ rename {recursion => Function_Pointers}/function_as_pointer.c (100%)
+ rename recursion/function_pointer1.c => Function_Pointers/function_pointer_basics.c (100%)
+ rename recursion/function_pointerSpecificNotes.txt => Function_Pointers/function_pointer_notes.txt (100%)
+ rename {recursion => Function_Pointers}/function_return_pointer.c (100%)
+ rename recursion/function_to_store_address.c => Function_Pointers/function_store_address.c (100%)
+ rename c_practice.c => Graphics/raylib_window.c (100%)
+ rename dma.c => Memory_DMA/malloc_dynamic_array.c (100%)
+ rename Client.java => Networking/Client.java (100%)
+ rename server.c => Networking/tcp_server_winsock.c (100%)
+ rename Notes.txt => Notes/comma_operator_notes.txt (100%)
+ rename Address_and_Pointer_with_Functions_in_C.c => Pointers/call_by_reference.c (100%)
+ rename Pointer1.c => Pointers/pointer_basics.c (100%)
+ rename recursion/python_imp_global_var_oop_counter_topic.txt => Python_Notes/global_var_oop_counter_topic.txt (100%)
+ rename recursion/python imp topics.txt => Python_Notes/python_important_topics.txt (100%)
+ rename array.html => Web/array.html (100%)
+ delete mode 100644 a.exe
+ delete mode 100644 recursion/a.exe
+ rename call_stack.c => recursion/call_stack_overflow.c (100%)
+ rename recursion1.c => recursion/recursion_stack_address.c (100%)
+ delete mode 100644 server.exe
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>git push
+Enumerating objects: 16, done.
+Counting objects: 100% (16/16), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (10/10), done.
+Writing objects: 100% (14/14), 1.69 KiB | 432.00 KiB/s, done.
+Total 14 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/shaanMS/C___of__Dennis____Ritchie
+   0c88773..b9f0951  main -> main
+
+C:\Users\username\Desktop\C\C___of__Dennis____Ritchie>
