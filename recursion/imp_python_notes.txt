@@ -1,0 +1,136 @@
+# Python – Complete Chat Brief Notes
+
+## 1. Python print() Function
+
+- `print()` ka kaam output screen par dikhana hai.
+- `print()` internally `None` return karta hai.
+
+python
+
+```python
+x = print("Hello")
+print(x)
+```
+
+Output:
+
+text
+
+```text
+Hello
+None
+```
+
+## 2. print() ke Alternatives
+
+| Method | Use |
+| --- | --- |
+| `print()` | Output display |
+| `sys.stdout.write()` | Output write karna |
+| `display()` | Jupyter Notebook mein output |
+| `return` | Function se value return karna |
+| Variable name | Jupyter Notebook mein value display |
+
+Example:
+
+python
+
+```python
+import sys
+sys.stdout.write("Hello Python")
+```
+
+Important:
+
+- `print()` → Screen par output.
+- `return` → Function se value wapas.
+- Normal Python script mein sirf variable likhne se output display nahi hota.
+
+## 3. Python Reflection API
+
+Definition: Reflection ek technique hai jisme Python program runtime par apne objects, classes, functions aur attributes ko inspect aur modify kar sakta hai.
+
+### Important Functions
+
+| Function | Work |
+| --- | --- |
+| `type()` | Object ka type |
+| `id()` | Object ki identity |
+| `dir()` | Attributes/methods ki list |
+| `getattr()` | Attribute ki value lena |
+| `setattr()` | Attribute set karna |
+| `hasattr()` | Attribute check karna |
+| `delattr()` | Attribute delete karna |
+| `isinstance()` | Instance check karna |
+| `callable()` | Callable check karna |
+| `vars()` | Object ka `__dict__` dekhna |
+
+### Examples
+
+python
+
+```python
+class Student:
+    name = "Rahul"
+
+s = Student()
+
+print(type(s))              # Object type
+print(dir(s))               # Attributes list
+print(getattr(s, "name"))   # Rahul
+print(hasattr(s, "name"))   # True
+
+setattr(s, "age", 20)
+print(s.age)                # 20
+
+delattr(s, "age")
+print(isinstance(s, Student))  # True
+```
+
+## 4. Introspection vs Reflection
+
+| Introspection | Reflection |
+| --- | --- |
+| Object ko inspect karna | Object ko inspect aur modify karna |
+| Information check | Information check + manipulation |
+| `type()`, `dir()` | `setattr()`, `delattr()` |
+
+## 5. Reflection ke Uses
+
+1. Dynamic programming
+2. Debugging
+3. Framework development
+4. Object inspection
+5. Dynamic attribute handling
+6. ORM libraries
+
+## 6. Important Interview Questions
+
+- Q. `print()` kya return karta hai? Ans: `None`.
+- Q. `return` aur `print()` mein difference? Ans: `print()` output show karta hai, `return` value wapas deta hai.
+- Q. Reflection kya hai? Ans: Runtime par objects ko inspect aur modify karna.
+- Q. `getattr()` aur `setattr()` mein difference? Ans: `getattr()` value read karta hai, `setattr()` value set karta hai.
+- Q. `hasattr()` kya karta hai? Ans: Attribute exist karta hai ya nahi check karta hai.
+- Q. `dir()` kya karta hai? Ans: Attributes aur methods ki list deta hai.
+
+## Quick Revision Trick
+
+Python Reflection Functions
+
+- `get` → Value lena
+- `set` → Value set karna
+- `has` → Check karna
+- `del` → Delete karna
+- `dir` → List dekhna
+- `type` → Type dekhna
+- `id` → Identity dekhna
+
+Sabse important concepts:
+
+1. `print()` returns `None`.
+2. `return` sends value back.
+3. Reflection works at runtime.
+4. Introspection means inspection.
+5. Reflection includes inspection and modification.
+
+One-line summary: Python mein `print()` output display karta hai, `return` value return karta hai aur Reflection runtime par objects ko inspect aur modify karne ki facility deta hai.
