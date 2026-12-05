@@ -12,18 +12,20 @@ int recursion(int n)
     }
    //  printf("\t*\n");
 
-     return recursion(n - 1) + recursion(n -2);
+     return recursion(n - 1) * recursion(n -2);
   }
 
 
 int main()
 
 {
- int ;
- printf("\n Fibonacci number of %dth term");
- scanf("%d",&n);
- n = recursion(6);
- printf("\n%d",n);
+ int n ,r ;
+ scanf("\n Enter a number for which you wanna do recursion %d ",&n);
+
+ printf("\n Fibonacci number of %dth term",n);
+ 
+ r = recursion(n);
+ printf("\n%d",r);
  return 0;
 }
   
