@@ -12,7 +12,7 @@ int recursion(int n)
     }
    //  printf("\t*\n");
 
-     return recursion(n - 1) * recursion(n -2);
+     return recursion(n - 1) + recursion(n -2);
   }
 
 
