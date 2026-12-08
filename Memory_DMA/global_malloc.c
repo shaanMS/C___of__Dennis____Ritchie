@@ -5,3 +5,5 @@ void main()
 {
 printf("%d",o[0]);
 }
+
+
