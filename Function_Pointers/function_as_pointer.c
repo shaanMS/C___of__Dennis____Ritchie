@@ -18,6 +18,7 @@ printf("\n add = %d",(a+b));
 int main()
 {
 
+
 tak_funct_poi_inp(add);
 
 }
