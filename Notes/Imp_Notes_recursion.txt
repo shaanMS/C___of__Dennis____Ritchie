@@ -1,0 +1,834 @@
+Complete Notes: Recurrence Relations and Methods to Solve Them
+
+Design and Analysis of Algorithms (DAA) | Easy English | Theory + Mathematical Expressions + Code + Examples
+
+These notes cover the important concepts of recurrence relations, substitution method, recursion tree method, and Master Theorem, including their relationship and exam-oriented examples.
+
+UNIT 1: Basics of Recurrence Relations
+
+1. What is a Recurrence Relation?
+
+A recurrence relation is a mathematical equation that defines the running time of a recursive algorithm in terms of the running time of its smaller inputs.
+
+In simple words, it tells us how much time an algorithm takes when a problem is divided into smaller problems.
+
+General form:
+
+T(n)=\text{Time of smaller problems}+
+\text{Extra work}
+
+Example:
+
+T(n)=2T(n/2)+n
+
+Here:
+
+- T(n) = Total time for input size n.
+- 2 = Number of recursive calls.
+- n/2 = Size of each smaller problem.
+- n = Extra work outside recursive calls.
+
+2. Important Terms
+
+Term | Meaning
+T(n) | Time complexity
+n | Input size
+a | Number of recursive calls
+b | Division factor
+f(n) | Extra work
+T(1) | Base condition
+k | Number of recursive levels
+
+3. How to Find a Recurrence Relation from Code
+
+Example 1: Single Recursive Call
+
+python
+
+def fun(n):
+    if n <= 1:
+        return
+    fun(n-1)
+
+Recurrence:
+
+T(n)=T(n-1)+1
+
+Base condition:
+
+T(1)=1
+
+Answer:
+
+\boxed{T(n)=\Theta(n)}
+
+Example 2: Two Recursive Calls
+
+python
+
+def fun(n):
+    if n <= 1:
+        return
+    fun(n-1)
+    fun(n-1)
+
+Recurrence:
+
+T(n)=2T(n-1)+1
+
+Answer:
+
+\boxed{T(n)=\Theta(2^n)}
+
+Example 3: Divide into Two Parts
+
+python
+
+def fun(n):
+    if n <= 1:
+        return
+    fun(n//2)
+    fun(n//2)
+    print(n)
+
+Recurrence:
+
+T(n)=2T(n/2)+n
+
+Answer:
+
+\boxed{T(n)=\Theta(n\log n)}
+
+UNIT 2: Substitution Method
+
+4. What is the Substitution Method?
+
+The substitution method is used to solve recurrence relations by repeatedly expanding the recurrence and identifying a mathematical pattern.
+
+It is also called the Iteration Method in many introductory explanations.
+
+Steps:
+
+1. Write the recurrence relation.
+2. Substitute the recurrence repeatedly.
+3. Identify the pattern.
+4. Find the number of steps.
+5. Calculate the final complexity.
+
+5. Substitution Method – Example 1
+
+Given:
+
+T(n)=T(n-1)+1
+
+Expand:
+
+T(n)=T(n-1)+1
+
+=T(n-2)+1+1
+
+=T(n-3)+3
+
+=T(n-k)+k
+
+Stop when:
+
+n-k=1
+
+k=n-1
+
+Therefore:
+
+T(n)=T(1)+n-1
+
+\boxed{T(n)=\Theta(n)}
+
+6. Substitution Method – Example 2
+
+Given:
+
+T(n)=T(n/2)+1
+
+Expand:
+
+T(n)=T(n/2)+1
+
+=T(n/4)+2
+
+=T(n/8)+3
+
+After k steps:
+
+T(n)=T(n/2^k)+k
+
+Base condition:
+
+n/2^k=1
+
+n=2^k
+
+Taking logarithm:
+
+k=\log_2 n
+
+Therefore:
+
+T(n)=T(1)+\log_2 n
+
+\boxed{T(n)=\Theta(\log n)}
+
+7. Substitution Method – Example 3
+
+Given:
+
+T(n)=2T(n/2)+n
+
+Expand:
+
+T(n)=2[T(n/2)]+n
+
+=2[2T(n/4)+n/2]+n
+
+=4T(n/4)+2n
+
+Again:
+
+=8T(n/8)+3n
+
+After k steps:
+
+T(n)=2^kT(n/2^k)+kn
+
+Stop when:
+
+n/2^k=1
+
+k=\log_2 n
+
+Substitute:
+
+T(n)=nT(1)+n\log_2 n
+
+Therefore:
+
+\boxed{T(n)=\Theta(n\log n)}
+
+UNIT 3: Recursion Tree Method
+
+8. What is the Recursion Tree Method?
+
+The recursion tree method represents recursive calls in the form of a tree.
+
+We calculate the cost at each level and add all the levels to get the total time complexity.
+
+Important formula:
+
+\text{Total Cost}=
+\sum \text{Cost at each level}
+
+9. Recursion Tree – Example 1
+
+Given:
+
+T(n)=2T(n/2)+n
+
+[FREE] T(n) = 2T(n/2) + n 1. Draw a recursion tree based on the given recurrence relation. - A problem of size - brainly.com
+
+brainly.com (https://brainly.com/question/30557942?utm_source=chatgpt.com)
+
+Calculation:
+
+Level | Number of Nodes | Cost per Node | Total Cost
+0 | 1 | n | n
+1 | 2 | n/2 | n
+2 | 4 | n/4 | n
+3 | 8 | n/8 | n
+k | 2^k | n/2^k | n
+
+Number of levels:
+
+k=\log_2 n
+
+Total cost:
+
+T(n)=n+n+n+\cdots
+
+There are \log_2 n levels.
+
+T(n)=n\log_2 n
+
+Final answer:
+
+\boxed{T(n)=\Theta(n\log n)}
+
+10. Recursion Tree – Example 2
+
+Given:
+
+T(n)=2T(n/2)+1
+
+Cost at each level:
+
+Level | Number of Nodes | Cost per Node | Total Cost
+0 | 1 | 1 | 1
+1 | 2 | 1 | 2
+2 | 4 | 1 | 4
+3 | 8 | 1 | 8
+k | 2^k | 1 | 2^k
+
+Number of levels:
+
+k=\log_2 n
+
+Total cost:
+
+T(n)=1+2+4+8+\cdots+n
+
+Using geometric series:
+
+T(n)=2n-1
+
+Therefore:
+
+\boxed{T(n)=\Theta(n)}
+
+11. Recursion Tree – Example 3
+
+Given:
+
+T(n)=T(n/2)+n
+
+Cost at each level:
+
+n+\frac n2+\frac n4+\frac n8+\cdots
+
+Using geometric series:
+
+S=\frac{n}{1-1/2}
+
+S=2n
+
+Therefore:
+
+\boxed{T(n)=\Theta(n)}
+
+UNIT 4: Master Theorem
+
+12. What is Master Theorem?
+
+Master Theorem is a shortcut method used to solve recurrence relations of divide-and-conquer algorithms.
+
+It helps us find time complexity without repeatedly expanding the recurrence.
+
+General formula:
+
+\boxed{T(n)=aT(n/b)+f(n)}
+
+Where:
+
+- a = Number of recursive calls.
+- b = Size division factor.
+- n/b = Size of each subproblem.
+- f(n) = Extra work outside recursion.
+
+First calculate:
+
+\boxed{p=\log_b a}
+
+Then compare f(n) with:
+
+n^p=n^{\log_b a}
+
+13. Three Cases of Master Theorem
+
+Case 1: Recursive work is bigger
+
+Condition:
+
+f(n)=O(n^{p-\epsilon})
+
+where \epsilon>0.
+
+Answer:
+
+\boxed{T(n)=\Theta(n^p)}
+
+Example:
+
+T(n)=2T(n/2)+1
+
+Step 1: Identify values.
+
+a=2,\quad b=2,\quad f(n)=1
+
+Step 2: Calculate.
+
+p=\log_2 2=1
+
+n^p=n
+
+Step 3: Compare.
+
+f(n)=1
+
+Here, 1 grows slower than n.
+
+Therefore, Case 1 applies.
+
+\boxed{T(n)=\Theta(n)}
+
+Case 2: Both works are equal
+
+Condition:
+
+f(n)=\Theta(n^p\log^k n)
+
+where k\geq 0.
+
+Answer:
+
+\boxed{T(n)=\Theta(n^p\log^{k+1}n)}
+
+Example:
+
+T(n)=2T(n/2)+n
+
+Step 1:
+
+a=2,\quad b=2,\quad f(n)=n
+
+Step 2:
+
+p=\log_2 2=1
+
+n^p=n
+
+Step 3: Compare.
+
+f(n)=n
+
+Both are equal.
+
+Therefore, Case 2 applies with k=0.
+
+T(n)=\Theta(n\log n)
+
+Case 3: Extra work is bigger
+
+Condition:
+
+f(n)=\Omega(n^{p+\epsilon})
+
+where \epsilon>0.
+
+Also, the regularity condition must hold:
+
+af(n/b)\leq cf(n)
+
+for some constant c<1.
+
+Answer:
+
+\boxed{T(n)=\Theta(f(n))}
+
+Example:
+
+T(n)=2T(n/2)+n^2
+
+Step 1:
+
+a=2,\quad b=2,\quad f(n)=n^2
+
+Step 2:
+
+p=\log_2 2=1
+
+n^p=n
+
+Step 3: Compare.
+
+f(n)=n^2
+
+Extra work grows faster than n.
+
+Regularity condition:
+
+2(n/2)^2=n^2/2
+
+\frac{n^2}{2}\leq cn^2
+
+Choose c=1/2, which is less than 1.
+
+Therefore, Case 3 applies.
+
+\boxed{T(n)=\Theta(n^2)}
+
+14. Master Theorem – Quick Comparison Table
+
+Case | Condition | Answer
+Case 1 | f(n) is smaller | \Theta(n^p)
+Case 2 | f(n) is equal | \Theta(n^p\log n) when k=0
+Case 3 | f(n) is bigger | \Theta(f(n))
+
+Easy trick to remember
+
+- Case 1: Recursive part wins.
+- Case 2: Both parts are equal.
+- Case 3: Extra work wins.
+
+15. Master Theorem – More Solved Examples
+
+Example A
+
+T(n)=4T(n/2)+n
+
+a=4,\quad b=2,\quad f(n)=n
+
+p=\log_2 4=2
+
+n^p=n^2
+
+Since n grows slower than n^2, Case 1 applies.
+
+\boxed{T(n)=\Theta(n^2)}
+
+Example B
+
+T(n)=3T(n/3)+n
+
+a=3,\quad b=3,\quad f(n)=n
+
+p=\log_3 3=1
+
+n^p=n
+
+Case 2 applies.
+
+\boxed{T(n)=\Theta(n\log n)}
+
+Example C
+
+T(n)=8T(n/2)+n^3
+
+a=8,\quad b=2,\quad f(n)=n^3
+
+p=\log_2 8=3
+
+n^p=n^3
+
+Case 2 applies.
+
+\boxed{T(n)=\Theta(n^3\log n)}
+
+Example D
+
+T(n)=2T(n/2)+n^3
+
+p=\log_2 2=1
+
+n^p=n
+
+Extra work is n^3, so Case 3 applies.
+
+\boxed{T(n)=\Theta(n^3)}
+
+UNIT 5: Relationship Between All Methods
+
+16. How Are All Four Concepts Connected?
+
+All four concepts are connected to finding the time complexity of recursive algorithms.
+
+1. Recursive Algorithm (Code)
+
+Identify recursive calls and input sizes
+
+2. Recurrence Relation
+
+T(n)=2T(n/2)+n
+
+3. Solve the recurrence using any applicable method
+
+Substitution
+
+Expand repeatedly
+
+Recursion Tree
+
+Calculate levels
+
+Master Theorem
+
+Apply cases
+
+4. Final Time Complexity
+
+\boxed{\Theta(n\log n)}
+
+17. Difference Between All Four Concepts
+
+Concept | What it does | Technique
+Recurrence Relation | Forms an equation | From recursive code
+Substitution Method | Solves an equation | Expansion
+Recursion Tree | Solves an equation | Tree diagram
+Master Theorem | Solves an equation | Mathematical formula
+
+18. When Can We Use Each Method?
+
+Recurrence | Suitable method
+T(n)=T(n-1)+1 | Substitution / Tree
+T(n)=T(n/2)+1 | Substitution / Tree / Master
+T(n)=2T(n/2)+n | All three
+T(n)=4T(n/2)+n | All three
+T(n)=T(n-1)+n | Substitution / Tree
+T(n)=2T(n/2)+n^2 | All three
+
+Important: Standard Master Theorem is designed for recurrences of the form aT(n/b)+f(n). It does not directly solve every recurrence, such as T(n)=T(n-1)+1.
+
+UNIT 6: Important Algorithms and Their Recurrence Relations
+
+19. Binary Search
+
+Code:
+
+python
+
+def binary_search(arr, low, high, key):
+    if low > high:
+        return -1
+
+    mid = (low + high) // 2
+
+    if arr[mid] == key:
+        return mid
+    elif key < arr[mid]:
+        return binary_search(arr, low, mid-1, key)
+    else:
+        return binary_search(arr, mid+1, high, key)
+
+Recurrence:
+
+T(n)=T(n/2)+1
+
+Solution:
+
+\boxed{T(n)=\Theta(\log n)}
+
+20. Merge Sort
+
+Code:
+
+python
+
+def merge_sort(arr):
+    if len(arr) <= 1:
+        return arr
+
+    mid = len(arr) // 2
+
+    left = merge_sort(arr[:mid])
+    right = merge_sort(arr[mid:])
+
+    return merge(left, right)
+
+Recurrence:
+
+T(n)=2T(n/2)+n
+
+Solution:
+
+\boxed{T(n)=\Theta(n\log n)}
+
+21. Quick Sort
+
+For the average case, assuming reasonably balanced partitions:
+
+T(n)=2T(n/2)+n
+
+\boxed{T(n)=\Theta(n\log n)}
+
+For the worst case:
+
+T(n)=T(n-1)+n
+
+\boxed{T(n)=\Theta(n^2)}
+
+22. Important Recurrence Relations and Answers
+
+Recurrence Relation | Complexity
+T(n)=T(n-1)+1 | \Theta(n)
+T(n)=T(n-1)+n | \Theta(n^2)
+T(n)=T(n/2)+1 | \Theta(\log n)
+T(n)=T(n/2)+n | \Theta(n)
+T(n)=2T(n/2)+1 | \Theta(n)
+T(n)=2T(n/2)+n | \Theta(n\log n)
+T(n)=2T(n/2)+n^2 | \Theta(n^2)
+T(n)=4T(n/2)+n | \Theta(n^2)
+T(n)=3T(n/2)+n | \Theta(n^{\log_2 3})
+T(n)=8T(n/2)+n^2 | \Theta(n^3)
+
+UNIT 7: Important Mathematical Formulas
+
+23. Logarithm Formula
+
+a^x=b
+
+Then:
+
+x=\log_a b
+
+Example:
+
+2^k=n
+
+\boxed{k=\log_2 n}
+
+24. Geometric Series Formula
+
+S=a+ar+ar^2+\cdots+ar^{k-1}
+
+\boxed{S=\frac{a(r^k-1)}{r-1}}
+
+For 0<r<1, the infinite series is:
+
+\boxed{S=\frac{a}{1-r}}
+
+25. Important Summation Formulas
+
+Formula | Result
+1+1+\cdots+1 (n terms) | n
+1+2+3+\cdots+n | \frac{n(n+1)}{2}
+1^2+2^2+\cdots+n^2 | \frac{n(n+1)(2n+1)}{6}
+1+2+4+8+\cdots+2^k | 2^{k+1}-1
+
+These formulas are useful in the substitution and recursion tree methods.
+
+UNIT 8: Limitations and Important Exam Points
+
+26. Limitations of Master Theorem
+
+Master Theorem cannot be directly applied to every recurrence.
+
+It is mainly applicable to:
+
+T(n)=aT(n/b)+f(n)
+
+Examples where standard Master Theorem does not directly apply:
+
+- T(n)=T(n-1)+1
+- T(n)=T(n-2)+n
+- T(n)=T(n/2)+T(n/3)+n
+
+For such recurrences, other techniques such as substitution or recursion trees may be useful.
+
+27. Difference Between Substitution and Recursion Tree
+
+Substitution Method | Recursion Tree Method
+Uses mathematical expansion | Uses a tree diagram
+Finds a repeated pattern | Calculates each level
+Can be used with induction to prove bounds | Adds costs of all levels
+Does not require drawing a tree | Requires drawing or analyzing a tree
+
+Important distinction: The substitution method is also used to prove an asymptotic bound using mathematical induction. Repeated expansion helps discover the answer, while induction verifies it.
+
+UNIT 9: Exam Preparation – Practice Questions
+
+Try these questions to test your understanding.
+
+DAA Practice Test
+
+8 Questions
+
+Q1. What is the recurrence relation for Merge Sort?
+
+T(n)=T(n/2)+1
+
+T(n)=2T(n/2)+n
+
+T(n)=T(n-1)+1
+
+Q2. Which method uses repeated expansion?
+
+Master Theorem
+
+Substitution Method
+
+Big-O Method
+
+Q3. Which method uses a tree diagram?
+
+Recursion Tree
+
+Master Theorem
+
+Omega
+
+Q4. In Master Theorem, what is p?
+
+log a
+
+log_b a
+
+a × b
+
+Q5. What is the complexity of T(n)=T(n/2)+1?
+
+O(n)
+
+O(n²)
+
+O(log n)
+
+Q6. Which case applies to T(n)=2T(n/2)+n²?
+
+Case 1
+
+Case 2
+
+Case 3
+
+Q7. What is the complexity of T(n)=4T(n/2)+n?
+
+Θ(n)
+
+Θ(n²)
+
+Θ(n log n)
+
+Q8. What is the complexity of T(n)=T(n-1)+n?
+
+Θ(n)
+
+Θ(n²)
+
+Θ(log n)
+
+Score: 0/8
+
+ Reset test
+
+Final Revision Sheet
+
+Four main concepts
+
+1. Recurrence Relation = Form the equation from recursive code.
+2. Substitution Method = Expand and verify using induction.
+3. Recursion Tree = Calculate cost level by level.
+4. Master Theorem = Solve using three mathematical cases.
+
+Master Theorem formula
+
+T(n)=aT(n/b)+f(n)
+
+p=\log_b a
+
+- Case 1: f(n) is smaller.
+- Case 2: f(n) is equal.
+- Case 3: f(n) is bigger (with regularity condition).
+
+Most important complexities
+
+O(1),\ O(\log n),\ O(n)
+
+O(n\log n),\ O(n^2),\ O(2^n)
+
+Exam preparation priority: Learn how to form recurrence relations from code, solve three examples using substitution, draw recursion trees, and solve at least one example from each of the three Master Theorem cases.
