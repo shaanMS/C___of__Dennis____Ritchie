@@ -12,7 +12,7 @@ int main()
     {
         mid = (low + high) / 2;
 
-        if (a[mid] == key)
+        if (a[mid] == key)  
         {
             printf("Element Found at index %d", mid);
             break;
