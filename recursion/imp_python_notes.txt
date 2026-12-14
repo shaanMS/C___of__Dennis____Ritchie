@@ -12,6 +12,7 @@ x = print("Hello")
 print(x)
 ```
 
+
 Output:
 
 text
